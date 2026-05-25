@@ -1,0 +1,3 @@
+SELECT ID, NAME, DATE, CLOSEDATE, SOLVEDATE, 
+takeintoaccountdate, time_to_resolve, time_to_own, DATE_CREATION
+FROM glpi_tickets;

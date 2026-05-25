@@ -1,0 +1,2 @@
+SELECT name, realname, firstname, comment
+from glpi_users;

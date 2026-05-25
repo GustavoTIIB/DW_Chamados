@@ -1,0 +1,37 @@
+Importação das Bibliotecas e Dependências:
+
+- pandas
+- numpy
+- sqlalchemy
+- psycopg2-binary
+- requests
+- python-dotenv
+- pyarrow
+
+Importação das Tabelas e seus usos:
+
+-glpi_tickets = Tabela Fato Principal
+-glpi_users = Requerente/Técnico
+-glpi_groups = Grupos
+-glpi_entities = Empresa/Unidade
+-glpi_locations = Localização
+-glpi_itilcategories = Categorias
+-glpi_slas = SLA
+
+Tabelas para efeito de documentação?
+
+-glpi_itilfollowups = Histórico
+-glpi_tickettasks = Atividades
+-glpi_itilsolutions = Solução
+-glpi_documents = Anexos
+-glpi_requesttypes = Origem Abertura
+-glpi_ticketvalidations = Aprovação
+
+Campos a Serem Criados:
+
+- Status 
+- Prioridade
+- Data
+
+
+
